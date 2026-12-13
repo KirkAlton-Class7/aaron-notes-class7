@@ -1,0 +1,919 @@
+{
+  "format": "class7-coursework-import.v1",
+  "source_owner": "KirkAlton-Class7",
+  "sources": {
+    "hmwk_09.09.2025_class7": {
+      "commit": "78308fc4f687a026a253aee73d03141db791fa04",
+      "tree": "49c00af0a5a6cfeedd231816d751160558f31001",
+      "destination": "coursework/2025/homework/2025-09-09",
+      "files": [
+        {
+          "source_path": "README.md",
+          "mode": "100644",
+          "source_blob": "7face16762bdb14832760eeb8ad10fc17c84aa7d",
+          "status": "identical",
+          "branch_blob": "7face16762bdb14832760eeb8ad10fc17c84aa7d"
+        },
+        {
+          "source_path": "instance_state_stopped.png",
+          "mode": "100644",
+          "source_blob": "786dea83990d4bb32df7779c8513d5752ffc8a85",
+          "status": "identical",
+          "branch_blob": "786dea83990d4bb32df7779c8513d5752ffc8a85"
+        },
+        {
+          "source_path": "startup_script.txt",
+          "mode": "100644",
+          "source_blob": "4804a6c37255b6d4e83af67faaf15e38806c098b",
+          "status": "identical",
+          "branch_blob": "4804a6c37255b6d4e83af67faaf15e38806c098b"
+        },
+        {
+          "source_path": "webserver.png",
+          "mode": "100644",
+          "source_blob": "2451aa68d1d0010441c51d9fdcb1d27273e7de9f",
+          "status": "identical",
+          "branch_blob": "2451aa68d1d0010441c51d9fdcb1d27273e7de9f"
+        },
+        {
+          "source_path": "webserver_details.png",
+          "mode": "100644",
+          "source_blob": "0da0f5162bbb0aec3fe74713b2978aaa1a69dd88",
+          "status": "identical",
+          "branch_blob": "0da0f5162bbb0aec3fe74713b2978aaa1a69dd88"
+        }
+      ]
+    },
+    "hmwk_09.23.2025_class7": {
+      "commit": "462ba06d82cbdc0f8eab1452faf3dac85e04f479",
+      "tree": "1b27f214561783ff449976aa2353e987a4a4c2ac",
+      "destination": "coursework/2025/homework/2025-09-23",
+      "files": [
+        {
+          "source_path": "README.md",
+          "mode": "100644",
+          "source_blob": "bf3de0c16c0e959bcf86689808f7ef05df0f2cba",
+          "status": "adapted",
+          "branch_blob": "9942f84c5c5bcd459ec0fa6f8c90ef680cab0973",
+          "reason": "Use the local coursework path or image reference."
+        },
+        {
+          "source_path": "launch_ec2.py",
+          "mode": "100644",
+          "source_blob": "bdc667dd99e3a8b2430bb4bc081b36dec0da24e4",
+          "status": "identical",
+          "branch_blob": "bdc667dd99e3a8b2430bb4bc081b36dec0da24e4"
+        },
+        {
+          "source_path": "week_2/lab_notes_09.16.2025.md",
+          "mode": "100644",
+          "source_blob": "4c7117ae8e932b3b020f18cd72967e78cfdf9db3",
+          "status": "identical",
+          "branch_blob": "4c7117ae8e932b3b020f18cd72967e78cfdf9db3"
+        },
+        {
+          "source_path": "week_3/about_me.md",
+          "mode": "100644",
+          "source_blob": "50d68d06c8535136339203d1398c7620e950c4cf",
+          "status": "identical",
+          "branch_blob": "50d68d06c8535136339203d1398c7620e950c4cf"
+        },
+        {
+          "source_path": "week_3/about_me.txt",
+          "mode": "100644",
+          "source_blob": "1fdcbe1385f0bb7fa7594e54b78938b8ab2c6568",
+          "status": "adapted",
+          "branch_blob": "f2996632ff705ab1deaf9a32a9e216051950977a",
+          "reason": "Use the local coursework path or image reference."
+        },
+        {
+          "source_path": "week_3/dusty_cloud_prayer.md",
+          "mode": "100644",
+          "source_blob": "0ebebc1936972e8af31c539ecf02c290df8f5003",
+          "status": "identical",
+          "branch_blob": "0ebebc1936972e8af31c539ecf02c290df8f5003"
+        },
+        {
+          "source_path": "week_3/images/chiang_mai_home.jpeg",
+          "mode": "100644",
+          "source_blob": "ba52cdbcb70c6c1653a402bc4b41f30cfc95ff94",
+          "status": "identical",
+          "branch_blob": "ba52cdbcb70c6c1653a402bc4b41f30cfc95ff94"
+        },
+        {
+          "source_path": "week_3/images/chiang_mai_mountains.jpeg",
+          "mode": "100644",
+          "source_blob": "af91b2accd00707679ab18b3419abc07468d6091",
+          "status": "identical",
+          "branch_blob": "af91b2accd00707679ab18b3419abc07468d6091"
+        },
+        {
+          "source_path": "week_3/images/chiang_mai_mountains_2.jpg",
+          "mode": "100644",
+          "source_blob": "dc6a34f3fee2706a41bea39f7555fc35b0911db2",
+          "status": "identical",
+          "branch_blob": "dc6a34f3fee2706a41bea39f7555fc35b0911db2"
+        },
+        {
+          "source_path": "week_3/images/dummy_repo.png",
+          "mode": "100644",
+          "source_blob": "53a1c979a1fcc49ac835ec75e946879aa75aaf86",
+          "status": "identical",
+          "branch_blob": "53a1c979a1fcc49ac835ec75e946879aa75aaf86"
+        },
+        {
+          "source_path": "week_3/images/favorite_hobby.jpeg",
+          "mode": "100644",
+          "source_blob": "84e92af181e6d6f939249686381d1250de046de5",
+          "reason": "Removed embedded GPS and device metadata. Image pixels and orientation match the source.",
+          "status": "adapted",
+          "branch_blob": "dcca1290d61db0ebba95238c6b040ee6933cc68c"
+        },
+        {
+          "source_path": "week_3/images/happy_place.jpeg",
+          "mode": "100644",
+          "source_blob": "31e38ede9dbed6253290adc25b9a27a3bd516974",
+          "reason": "Removed embedded GPS and device metadata. Image pixels and orientation match the source.",
+          "status": "adapted",
+          "branch_blob": "e34c2318371314a6028748869a94a7ae7e4e8e0d"
+        },
+        {
+          "source_path": "week_3/images/indonesian_woman.jpeg",
+          "mode": "100644",
+          "source_blob": "1eceb8311ed42f2fbbac26ccabcb62abcbfde3e5",
+          "status": "identical",
+          "branch_blob": "1eceb8311ed42f2fbbac26ccabcb62abcbfde3e5"
+        },
+        {
+          "source_path": "week_3/images/killer_coda_lessons.png",
+          "mode": "100644",
+          "source_blob": "5c95c261bececfaa7a85d6a94bc6912f3efa2ea0",
+          "status": "identical",
+          "branch_blob": "5c95c261bececfaa7a85d6a94bc6912f3efa2ea0"
+        },
+        {
+          "source_path": "week_3/images/public_ssh_keys.png",
+          "mode": "100644",
+          "source_blob": "5feb939f1c7379e55d364b13fe5079539165e1e3",
+          "status": "identical",
+          "branch_blob": "5feb939f1c7379e55d364b13fe5079539165e1e3"
+        },
+        {
+          "source_path": "week_3/killer_coda_notes.md",
+          "mode": "100644",
+          "source_blob": "cec00be153d4db81eca0c4bbdb261fed04ebde07",
+          "status": "identical",
+          "branch_blob": "cec00be153d4db81eca0c4bbdb261fed04ebde07"
+        },
+        {
+          "source_path": "week_3/lab_notes_09.23.2025.md",
+          "mode": "100644",
+          "source_blob": "6be8d9044957978fb37e3be6f2537547dce43451",
+          "status": "adapted",
+          "branch_blob": "debfcb5967070b4aea799aca7367663c12f246ca",
+          "reason": "Use the local coursework path or image reference."
+        }
+      ]
+    },
+    "hmwk_10.04.2025_class7": {
+      "commit": "c3cbecb03c2047d1833de804dcfbca1789ade61a",
+      "tree": "b923954c05543362864bcb747dc4c1fa6e32d281",
+      "destination": "coursework/2025/homework/2025-10-04",
+      "files": [
+        {
+          "source_path": "In_Class_Notes_10.02.2025.md",
+          "mode": "100644",
+          "source_blob": "9707a379c36c9b6c77ae081d608cc91e0d0eb99e",
+          "status": "identical",
+          "branch_blob": "9707a379c36c9b6c77ae081d608cc91e0d0eb99e"
+        },
+        {
+          "source_path": "Lab_Notes_10.04.2025.md",
+          "mode": "100644",
+          "source_blob": "22354fb3925cffd41f8841c2dc3464a2e3a25a1d",
+          "status": "identical",
+          "branch_blob": "22354fb3925cffd41f8841c2dc3464a2e3a25a1d"
+        },
+        {
+          "source_path": "README.md",
+          "mode": "100644",
+          "source_blob": "9551989be8cc3f959860aab6954b0d0075baafb3",
+          "status": "identical",
+          "branch_blob": "9551989be8cc3f959860aab6954b0d0075baafb3"
+        },
+        {
+          "source_path": "bam_4.1_class7.md",
+          "mode": "100644",
+          "source_blob": "15a30cbe5692ea614d1c04a6f1007a7f7b0b5548",
+          "status": "adapted",
+          "branch_blob": "c3fefb704c7b3720541cdec8040aee13d633f5d6",
+          "reason": "Use the local coursework path or image reference."
+        },
+        {
+          "source_path": "images/aws_instances.png",
+          "mode": "100644",
+          "source_blob": "b1d67824ef4745f49cf9509dbb7c68301f78e8c9",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "14b7be574c1749400d8d5e18bb9f841648036a4c"
+        },
+        {
+          "source_path": "images/az_and_subnet_configuration.png",
+          "mode": "100644",
+          "source_blob": "166f08428bb25d17e2d58bb31bb943c91f34c3b9",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "3d132e8738394b13b6b45fbb96cf1f2fca4290e0"
+        },
+        {
+          "source_path": "images/bastion_connect.png",
+          "mode": "100644",
+          "source_blob": "32f49585230fe09ff93ee4b59b477947bfb56448",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "0857be784fcec0007d3cdffa5f9dd2aa8ca4a292"
+        },
+        {
+          "source_path": "images/bastion_details.png",
+          "mode": "100644",
+          "source_blob": "67f4ef54582672fdcb9c055775da62f428379bfd",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "d627a002780302a2f213ebeffa2ef3eca97aa8c3"
+        },
+        {
+          "source_path": "images/bastion_host_desktop.png",
+          "mode": "100644",
+          "source_blob": "31f1fe9633b9ad2c550a9e4d9a73805255a8f126",
+          "status": "identical",
+          "branch_blob": "31f1fe9633b9ad2c550a9e4d9a73805255a8f126"
+        },
+        {
+          "source_path": "images/bastion_password.png",
+          "mode": "100644",
+          "source_blob": "cb2688c348d3da22db3632fbf87d3fe383b9cb61",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "5bbb2d4a995277ed934b1685f4afb20d6b05d0bf"
+        },
+        {
+          "source_path": "images/bastion_sg.png",
+          "mode": "100644",
+          "source_blob": "df5cf9c9093d6706abf377a56555d36f338d00df",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "758301be44a26909bccd60fa393948ea43e4600b"
+        },
+        {
+          "source_path": "images/binary_game.png",
+          "mode": "100644",
+          "source_blob": "3dbd98d7c76e40a7febeee4c61514e54608d12eb",
+          "status": "identical",
+          "branch_blob": "3dbd98d7c76e40a7febeee4c61514e54608d12eb"
+        },
+        {
+          "source_path": "images/client_sg.png",
+          "mode": "100644",
+          "source_blob": "d6438938c009c8fbffc9c5723a0a4a40163a36f0",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "ee25591e8a5f0a1f22c4a128fe39383d26f896ae"
+        },
+        {
+          "source_path": "images/edit_private_data_route_tables_1.png",
+          "mode": "100644",
+          "source_blob": "838706e5a9cc3b7dc81600228fda7a980391ed05",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "9e37207f32c30b8435ac9406a5905317d04d3aa2"
+        },
+        {
+          "source_path": "images/edit_private_data_route_tables_2.png",
+          "mode": "100644",
+          "source_blob": "a5cdbb0199c70ad1a567fa7869c1353ce0961bf4",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "c5e22afda96fc57fc20efd9dbced5ffbfd622665"
+        },
+        {
+          "source_path": "images/final_checks.png",
+          "mode": "100644",
+          "source_blob": "0bd1db34e9a8053c6e761e16c6e7d502524285fd",
+          "status": "identical",
+          "branch_blob": "0bd1db34e9a8053c6e761e16c6e7d502524285fd"
+        },
+        {
+          "source_path": "images/launch_the_vpc_wizard.png",
+          "mode": "100644",
+          "source_blob": "6802ec95662a02d3ffe5ece18e0197d8bbd5b2ea",
+          "status": "identical",
+          "branch_blob": "6802ec95662a02d3ffe5ece18e0197d8bbd5b2ea"
+        },
+        {
+          "source_path": "images/maarek_saa_section_27.png",
+          "mode": "100644",
+          "source_blob": "13464bc04c69982e11d0a664588670a4b4a384fb",
+          "status": "identical",
+          "branch_blob": "13464bc04c69982e11d0a664588670a4b4a384fb"
+        },
+        {
+          "source_path": "images/name_vpc_elements_and_review.png",
+          "mode": "100644",
+          "source_blob": "816d0045299b953e456257f7192e5af6b0ec871b",
+          "status": "identical",
+          "branch_blob": "816d0045299b953e456257f7192e5af6b0ec871b"
+        },
+        {
+          "source_path": "images/nat_gateway_and_vpc_endpoints.png",
+          "mode": "100644",
+          "source_blob": "21475856c44e9b627be2a40cc4ecaf72fcb6d538",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "959ce1a057293fd08c191b10165deba9c6d404aa"
+        },
+        {
+          "source_path": "images/private_client_1_page.png",
+          "mode": "100644",
+          "source_blob": "c76a8f7f3d42f50f68dbbe344f07e939a8c9e446",
+          "status": "identical",
+          "branch_blob": "c76a8f7f3d42f50f68dbbe344f07e939a8c9e446"
+        },
+        {
+          "source_path": "images/private_client_2_page.png",
+          "mode": "100644",
+          "source_blob": "c3bffc9a65ceb7aa679faf3b09c072796322c68c",
+          "status": "identical",
+          "branch_blob": "c3bffc9a65ceb7aa679faf3b09c072796322c68c"
+        },
+        {
+          "source_path": "images/private_client_3_page.png",
+          "mode": "100644",
+          "source_blob": "bcb93916d7705ffc04146f1f1732d8b6d66dc3c5",
+          "status": "identical",
+          "branch_blob": "bcb93916d7705ffc04146f1f1732d8b6d66dc3c5"
+        },
+        {
+          "source_path": "images/rdp_client_add_pc.png",
+          "mode": "100644",
+          "source_blob": "55a36652a7350c90e4576b22a4ec195b928a2ebc",
+          "status": "identical",
+          "branch_blob": "55a36652a7350c90e4576b22a4ec195b928a2ebc"
+        },
+        {
+          "source_path": "images/rdp_client_pc_details.png",
+          "mode": "100644",
+          "source_blob": "f0a4125f04fb4e90bbf9541be3df2cd85b658d91",
+          "status": "identical",
+          "branch_blob": "f0a4125f04fb4e90bbf9541be3df2cd85b658d91"
+        },
+        {
+          "source_path": "images/run_ssh.png",
+          "mode": "100644",
+          "source_blob": "5236c6ec69c3a8fac692f679b1529378253629f0",
+          "status": "identical",
+          "branch_blob": "5236c6ec69c3a8fac692f679b1529378253629f0"
+        },
+        {
+          "source_path": "images/ssh_key_bastion.png",
+          "mode": "100644",
+          "source_blob": "78ae34c515934350fd9c8f9929dbbf6266ee6137",
+          "status": "identical",
+          "branch_blob": "78ae34c515934350fd9c8f9929dbbf6266ee6137"
+        },
+        {
+          "source_path": "images/ssh_private_client_1.png",
+          "mode": "100644",
+          "source_blob": "50fc4db0f58ee3d1c92acc4e8dccd09920a5d06c",
+          "status": "identical",
+          "branch_blob": "50fc4db0f58ee3d1c92acc4e8dccd09920a5d06c"
+        },
+        {
+          "source_path": "images/ssh_private_client_2_and_3.png",
+          "mode": "100644",
+          "source_blob": "ec9f0b77c88fe4111244f72e9121aae45c14aca9",
+          "status": "identical",
+          "branch_blob": "ec9f0b77c88fe4111244f72e9121aae45c14aca9"
+        },
+        {
+          "source_path": "images/subnet_cidr_blocks.png",
+          "mode": "100644",
+          "source_blob": "608fac78c5b9d103cefc1febc2a844e7df6f0d90",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "d6b5de227e5c4edbf38ad89eedf74c213c431d14"
+        },
+        {
+          "source_path": "images/vpc_settings_and_cidr_block.png",
+          "mode": "100644",
+          "source_blob": "e71a947aaea97e7787a967b7ecfc5b9100f76210",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "2c38e5cfad9c5ddfa343fb02e550bdd7161f2bd4"
+        },
+        {
+          "source_path": "images/vpc_setup.png",
+          "mode": "100644",
+          "source_blob": "c1929223d91e913b2229691b4a41dd8ebff88050",
+          "status": "identical",
+          "branch_blob": "c1929223d91e913b2229691b4a41dd8ebff88050"
+        },
+        {
+          "source_path": "private_client_1_script.sh",
+          "mode": "100644",
+          "source_blob": "b2c41bac56d071b307515b2547e31077113e5416",
+          "status": "identical",
+          "branch_blob": "b2c41bac56d071b307515b2547e31077113e5416"
+        },
+        {
+          "source_path": "private_client_2_script.sh",
+          "mode": "100644",
+          "source_blob": "e66fbd29502045d12631c7a939238826dd4b1865",
+          "status": "identical",
+          "branch_blob": "e66fbd29502045d12631c7a939238826dd4b1865"
+        },
+        {
+          "source_path": "private_client_3_script.sh",
+          "mode": "100644",
+          "source_blob": "593beba12e42a9b9c9029506253bac0da0ed5c70",
+          "status": "identical",
+          "branch_blob": "593beba12e42a9b9c9029506253bac0da0ed5c70"
+        }
+      ]
+    },
+    "hmwk_10.21.2025_class7": {
+      "commit": "fc24669c05c133cf53c1074beb371616b902e166",
+      "tree": "8dbe13126ff850d358d994f6c5320bbd1e88ec67",
+      "destination": "coursework/2025/homework/2025-10-21",
+      "files": [
+        {
+          "source_path": "README.md",
+          "mode": "100644",
+          "source_blob": "008f3b2d28e18cc3735718dc09bba6f9c6469827",
+          "status": "identical",
+          "branch_blob": "008f3b2d28e18cc3735718dc09bba6f9c6469827"
+        },
+        {
+          "source_path": "aaron_vpc_demo.md",
+          "mode": "100644",
+          "source_blob": "9732c06726dbf62108abdd27d51816207138c7d0",
+          "status": "identical",
+          "branch_blob": "9732c06726dbf62108abdd27d51816207138c7d0"
+        },
+        {
+          "source_path": "images/01_cd_terraform.png",
+          "mode": "100644",
+          "source_blob": "b3d49064ad27ad506481e18f9fabf5195268fa2c",
+          "status": "identical",
+          "branch_blob": "b3d49064ad27ad506481e18f9fabf5195268fa2c"
+        },
+        {
+          "source_path": "images/01_git_clone_cd.png",
+          "mode": "100644",
+          "source_blob": "2c182e685837d39de495c2aefe2909b0d08098de",
+          "status": "identical",
+          "branch_blob": "2c182e685837d39de495c2aefe2909b0d08098de"
+        },
+        {
+          "source_path": "images/02_mkdir.png",
+          "mode": "100644",
+          "source_blob": "66cf07b62eaa7cf6c7fdebb64e5f21e9dd1f0a2e",
+          "status": "identical",
+          "branch_blob": "66cf07b62eaa7cf6c7fdebb64e5f21e9dd1f0a2e"
+        },
+        {
+          "source_path": "images/02_terraform_init.png",
+          "mode": "100644",
+          "source_blob": "aad1abddcf2fb0950bd9c185384cddb72569482e",
+          "status": "identical",
+          "branch_blob": "aad1abddcf2fb0950bd9c185384cddb72569482e"
+        },
+        {
+          "source_path": "images/03_cd_dry_run.png",
+          "mode": "100644",
+          "source_blob": "a778b06774b5edb48ee9d3c5b047064ecdff0e05",
+          "status": "identical",
+          "branch_blob": "a778b06774b5edb48ee9d3c5b047064ecdff0e05"
+        },
+        {
+          "source_path": "images/03_terraform_validate.png",
+          "mode": "100644",
+          "source_blob": "0bb950bfafd870dc739113508707bfaf4d9ea10c",
+          "status": "identical",
+          "branch_blob": "0bb950bfafd870dc739113508707bfaf4d9ea10c"
+        },
+        {
+          "source_path": "images/04_terraform_plan.png",
+          "mode": "100644",
+          "source_blob": "4a2634baeb4d3db64c6e113c0f503ed38a4aa065",
+          "status": "identical",
+          "branch_blob": "4a2634baeb4d3db64c6e113c0f503ed38a4aa065"
+        },
+        {
+          "source_path": "images/04_vs_code.png",
+          "mode": "100644",
+          "source_blob": "739983ab26e7503579a57dca3b00caebaf73490b",
+          "status": "identical",
+          "branch_blob": "739983ab26e7503579a57dca3b00caebaf73490b"
+        },
+        {
+          "source_path": "images/05_terraform_apply_confirm.png",
+          "mode": "100644",
+          "source_blob": "37524d451f7b0029a77c9a1307a5a9f7cee07286",
+          "status": "identical",
+          "branch_blob": "37524d451f7b0029a77c9a1307a5a9f7cee07286"
+        },
+        {
+          "source_path": "images/05_touch_0-auth.png",
+          "mode": "100644",
+          "source_blob": "be1864e988a68d6d7bd3bce2313c9f2c90bedad4",
+          "status": "identical",
+          "branch_blob": "be1864e988a68d6d7bd3bce2313c9f2c90bedad4"
+        },
+        {
+          "source_path": "images/06_modify_0-auth.png",
+          "mode": "100644",
+          "source_blob": "98dd71d7711b5e890b6de4c421e6077d98243167",
+          "status": "identical",
+          "branch_blob": "98dd71d7711b5e890b6de4c421e6077d98243167"
+        },
+        {
+          "source_path": "images/06_terraform_apply_complete.png",
+          "mode": "100644",
+          "source_blob": "02ad5a8426f854119d6ffbf683eb1b7c3e367846",
+          "status": "identical",
+          "branch_blob": "02ad5a8426f854119d6ffbf683eb1b7c3e367846"
+        },
+        {
+          "source_path": "images/07_terraform_init.png",
+          "mode": "100644",
+          "source_blob": "2d6d8036efb893d4e2c4362a4425064758eade36",
+          "status": "identical",
+          "branch_blob": "2d6d8036efb893d4e2c4362a4425064758eade36"
+        },
+        {
+          "source_path": "images/07_terraform_state_list_1.png",
+          "mode": "100644",
+          "source_blob": "c1cc28363fea65f5175d47e1e6ea1f5325b526ff",
+          "status": "identical",
+          "branch_blob": "c1cc28363fea65f5175d47e1e6ea1f5325b526ff"
+        },
+        {
+          "source_path": "images/08_aws_confirmation_1.png",
+          "mode": "100644",
+          "source_blob": "403576ef3f7f80d65cdfa35497dc6fd1668dee9c",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "8d81fd9f42a4a002f73567b3df20c30a09dc422f"
+        },
+        {
+          "source_path": "images/08_configure_gitignore.png",
+          "mode": "100644",
+          "source_blob": "91666d94205fb83823856097e7dc131e3f7bc825",
+          "status": "identical",
+          "branch_blob": "91666d94205fb83823856097e7dc131e3f7bc825"
+        },
+        {
+          "source_path": "images/09_aws_confirmation_2.png",
+          "mode": "100644",
+          "source_blob": "21dd1aa1650a170903b85e6d98c347289247016c",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "eea964e757b618c421b4d27d636a64265332cfb8"
+        },
+        {
+          "source_path": "images/09_terraform_validate.png",
+          "mode": "100644",
+          "source_blob": "2019a64860dcac865ed86c5074751c4a26d34dca",
+          "status": "identical",
+          "branch_blob": "2019a64860dcac865ed86c5074751c4a26d34dca"
+        },
+        {
+          "source_path": "images/10_terraform_destroy_confirm.png",
+          "mode": "100644",
+          "source_blob": "c13973d79878dfd855908366a89e4e087319f69e",
+          "status": "identical",
+          "branch_blob": "c13973d79878dfd855908366a89e4e087319f69e"
+        },
+        {
+          "source_path": "images/10_terraform_plan.png",
+          "mode": "100644",
+          "source_blob": "4a1727dd3b54147741e4818da3b0b9830ab666d5",
+          "status": "identical",
+          "branch_blob": "4a1727dd3b54147741e4818da3b0b9830ab666d5"
+        },
+        {
+          "source_path": "images/11_terraform_apply.png",
+          "mode": "100644",
+          "source_blob": "4a1727dd3b54147741e4818da3b0b9830ab666d5",
+          "status": "identical",
+          "branch_blob": "4a1727dd3b54147741e4818da3b0b9830ab666d5"
+        },
+        {
+          "source_path": "images/11_terraform_destroy_complete.png",
+          "mode": "100644",
+          "source_blob": "23bbcd5feb8d6eb00c8976e47c4557c23684f2be",
+          "status": "identical",
+          "branch_blob": "23bbcd5feb8d6eb00c8976e47c4557c23684f2be"
+        },
+        {
+          "source_path": "images/12_terraform_state_list_2.png",
+          "mode": "100644",
+          "source_blob": "6e82baf30a647299144cfed6869ef4494b51f069",
+          "status": "identical",
+          "branch_blob": "6e82baf30a647299144cfed6869ef4494b51f069"
+        },
+        {
+          "source_path": "images/13_aws_confirmation_2.png",
+          "mode": "100644",
+          "source_blob": "7760f47f752906dea8e5052b41f54a8cb2904831",
+          "reason": "Masked AWS account identifiers in console evidence.",
+          "status": "adapted",
+          "branch_blob": "7ed9da7a518f08ea2e85d23718fa7670e0b3a4a2"
+        },
+        {
+          "source_path": "images/aws_sts_get_caller_identity.png",
+          "mode": "100644",
+          "source_blob": "a74d61c79b6f3269bc5c373dada642d81515ffa8",
+          "reason": "Masked AWS caller identity details.",
+          "status": "adapted",
+          "branch_blob": "31d2f04a9ef9ad559e609576fd43b889db5b00eb"
+        },
+        {
+          "source_path": "images/terraform_apply.png",
+          "mode": "100644",
+          "source_blob": "6b84b6a8262efe74c4a5cfb82572c0e6bcb4ca2a",
+          "status": "identical",
+          "branch_blob": "6b84b6a8262efe74c4a5cfb82572c0e6bcb4ca2a"
+        },
+        {
+          "source_path": "prerequisites.md",
+          "mode": "100644",
+          "source_blob": "d9703f7c480ffc87bb50264c4dcdfadf7518f34f",
+          "status": "adapted",
+          "branch_blob": "861792941d56c0c5648fdd279e53162c85a56ea6",
+          "reason": "Use the local coursework path or image reference."
+        },
+        {
+          "source_path": "terraform_dry_run.md",
+          "mode": "100644",
+          "source_blob": "a9e4d7d895d456107345fac80b75b33d9315cc99",
+          "status": "identical",
+          "branch_blob": "a9e4d7d895d456107345fac80b75b33d9315cc99"
+        }
+      ]
+    },
+    "bam_1.1_class7": {
+      "commit": "a2bba420d02cf0e042d7d029c5125561bf5b1db8",
+      "tree": "0a7f206aff94ca40cbc6b83f687a8662b9fa8b94",
+      "destination": "coursework/2025/bam/1.1",
+      "files": [
+        {
+          "source_path": "bam_1.1.sh",
+          "mode": "100644",
+          "source_blob": "74aae554e2de61f44e5ebe636476762c6e14493e",
+          "status": "identical",
+          "branch_blob": "74aae554e2de61f44e5ebe636476762c6e14493e"
+        },
+        {
+          "source_path": "instance_state_stopped.png",
+          "mode": "100644",
+          "source_blob": "7ee223bb6c3982ee89b0c414ba63ec5c1c5d62c6",
+          "status": "identical",
+          "branch_blob": "7ee223bb6c3982ee89b0c414ba63ec5c1c5d62c6"
+        },
+        {
+          "source_path": "web_server_details.png",
+          "mode": "100644",
+          "source_blob": "63ce5a294c41efe025780bc58e3841dcd765d557",
+          "status": "identical",
+          "branch_blob": "63ce5a294c41efe025780bc58e3841dcd765d557"
+        }
+      ]
+    },
+    "bam_1.2_class7": {
+      "commit": "0510054493e9eb327a7e3e40e2f209ae8703de4e",
+      "tree": "f4031df76f55c94766d6860bce407c444827bb6d",
+      "destination": "coursework/2025/bam/1.2",
+      "files": [
+        {
+          "source_path": "BAM_1.2.sh",
+          "mode": "100644",
+          "source_blob": "2c2d1b37b3dad8acf10caea524de794f7714de0f",
+          "status": "identical",
+          "branch_blob": "2c2d1b37b3dad8acf10caea524de794f7714de0f"
+        },
+        {
+          "source_path": "instance_state_stopped.png",
+          "mode": "100644",
+          "source_blob": "11891cd75ed25a09f61599fe4baa92e7d3a6996a",
+          "status": "identical",
+          "branch_blob": "11891cd75ed25a09f61599fe4baa92e7d3a6996a"
+        },
+        {
+          "source_path": "web_server_details.png",
+          "mode": "100644",
+          "source_blob": "3358d891af45668865a6c38bba6ce405a1d71b92",
+          "status": "identical",
+          "branch_blob": "3358d891af45668865a6c38bba6ce405a1d71b92"
+        }
+      ]
+    },
+    "bam_3.1_class7": {
+      "commit": "92f9a19182d7363f4b82a99399465424bf1ff00d",
+      "tree": "926f4170f16f2b9d914e0ccf35e2a9a7ccd36d6e",
+      "destination": "coursework/2025/bam/3.1",
+      "files": [
+        {
+          "source_path": "README.md",
+          "mode": "100644",
+          "source_blob": "c5a06c7b991a238da6325dd39ffe20d2976cbb96",
+          "status": "identical",
+          "branch_blob": "c5a06c7b991a238da6325dd39ffe20d2976cbb96"
+        },
+        {
+          "source_path": "images/desktop_homebrew_install-main.png",
+          "mode": "100644",
+          "source_blob": "93f6c0468c348a3e1a3d7b83ec2f98b671c671cb",
+          "reason": "Masked a personal email in terminal output.",
+          "status": "adapted",
+          "branch_blob": "8ee0d03bce72c5ecd4a063567da6e2b1317bbfec"
+        },
+        {
+          "source_path": "images/folders_and_subfolders.png",
+          "mode": "100644",
+          "source_blob": "8416677b84ed028c732f2a2082495549c1ea3ab5",
+          "status": "identical",
+          "branch_blob": "8416677b84ed028c732f2a2082495549c1ea3ab5"
+        }
+      ]
+    },
+    "bam_3.2_class7": {
+      "commit": "ef934f7f18092a3eb1dc65d569871bc80636f01f",
+      "tree": "77a920f81961018a1b1df36e0d8cfc9309a1c105",
+      "destination": "coursework/2025/bam/3.2",
+      "files": [
+        {
+          "source_path": "README.md",
+          "mode": "100644",
+          "source_blob": "aade35a709eb934c11503397a2928b7f910e4f98",
+          "status": "identical",
+          "branch_blob": "aade35a709eb934c11503397a2928b7f910e4f98"
+        },
+        {
+          "source_path": "images/01_create_new_branch.png",
+          "mode": "100644",
+          "source_blob": "6141562406d878ebdefa29beab90b941edae1bd2",
+          "status": "identical",
+          "branch_blob": "6141562406d878ebdefa29beab90b941edae1bd2"
+        },
+        {
+          "source_path": "images/02_add_files.png",
+          "mode": "100644",
+          "source_blob": "9efc09309304a6a6ff1a2815c2d32c73c46f3893",
+          "status": "identical",
+          "branch_blob": "9efc09309304a6a6ff1a2815c2d32c73c46f3893"
+        },
+        {
+          "source_path": "images/03_commit.png",
+          "mode": "100644",
+          "source_blob": "01e355daa24bd48ad76b42edae1dd23dc6ff6524",
+          "status": "identical",
+          "branch_blob": "01e355daa24bd48ad76b42edae1dd23dc6ff6524"
+        },
+        {
+          "source_path": "images/04_push_to_branch.png",
+          "mode": "100644",
+          "source_blob": "3481f77da7e1a41b204bfadc0625942581d73cf6",
+          "status": "identical",
+          "branch_blob": "3481f77da7e1a41b204bfadc0625942581d73cf6"
+        },
+        {
+          "source_path": "images/05_verify_branch_activity.png",
+          "mode": "100644",
+          "source_blob": "54ce5870d259c5140c3de1ffd6f401a3cd63c64d",
+          "status": "identical",
+          "branch_blob": "54ce5870d259c5140c3de1ffd6f401a3cd63c64d"
+        },
+        {
+          "source_path": "images/06_switch_to_main.png",
+          "mode": "100644",
+          "source_blob": "3ed148942050213123aac1521899ea4c17511166",
+          "status": "identical",
+          "branch_blob": "3ed148942050213123aac1521899ea4c17511166"
+        },
+        {
+          "source_path": "images/07_merge_main.png",
+          "mode": "100644",
+          "source_blob": "1de70b7b739061974c2cc11966caa69fa30dc06a",
+          "status": "identical",
+          "branch_blob": "1de70b7b739061974c2cc11966caa69fa30dc06a"
+        },
+        {
+          "source_path": "images/08_push_to_main.png",
+          "mode": "100644",
+          "source_blob": "000d1c759089181a4d740ba99dfc45c2c544c7ff",
+          "status": "identical",
+          "branch_blob": "000d1c759089181a4d740ba99dfc45c2c544c7ff"
+        },
+        {
+          "source_path": "images/09_verify_main_update.png",
+          "mode": "100644",
+          "source_blob": "3d73784326743eefef4b0631fb9b6db6049a9a54",
+          "status": "identical",
+          "branch_blob": "3d73784326743eefef4b0631fb9b6db6049a9a54"
+        },
+        {
+          "source_path": "images/10_delete_local_branch.png",
+          "mode": "100644",
+          "source_blob": "4917f3931432610413c47b9088d6b29b21eddb26",
+          "status": "identical",
+          "branch_blob": "4917f3931432610413c47b9088d6b29b21eddb26"
+        },
+        {
+          "source_path": "images/11_push_delete_to_github.png",
+          "mode": "100644",
+          "source_blob": "912f12c90a96d2270fddc9a4b154d060ee03a853",
+          "status": "identical",
+          "branch_blob": "912f12c90a96d2270fddc9a4b154d060ee03a853"
+        },
+        {
+          "source_path": "images/12_verify_branch_deleted.png",
+          "mode": "100644",
+          "source_blob": "bca5f705bc434881465c7a64bfac79395d7862b9",
+          "status": "identical",
+          "branch_blob": "bca5f705bc434881465c7a64bfac79395d7862b9"
+        },
+        {
+          "source_path": "images/modify_branch copy.png",
+          "mode": "100644",
+          "source_blob": "8be3c9c289883e045bf866e5db9e0ea4e08538b0",
+          "status": "identical",
+          "branch_blob": "8be3c9c289883e045bf866e5db9e0ea4e08538b0"
+        }
+      ]
+    },
+    "bahga_box_2.1_class7": {
+      "commit": "914d212193a3519e53b4fdfe8039eba93065c37b",
+      "tree": "6f0be8cd18a507fb4430fb26adaafe0cb7471753",
+      "destination": "coursework/2025/bahga-box/2.1",
+      "files": [
+        {
+          "source_path": "KeyError.png",
+          "mode": "100644",
+          "source_blob": "875085a2e4af3903666a95bdacf442f5d4ccdfc4",
+          "status": "identical",
+          "branch_blob": "875085a2e4af3903666a95bdacf442f5d4ccdfc4"
+        },
+        {
+          "source_path": "README.md",
+          "mode": "100644",
+          "source_blob": "c4a91a75bd1c69da1b47561f251de684d3bd9bd3",
+          "status": "identical",
+          "branch_blob": "c4a91a75bd1c69da1b47561f251de684d3bd9bd3"
+        },
+        {
+          "source_path": "lanch_py_instance.png",
+          "mode": "100644",
+          "source_blob": "6898e43d0ea47a0a07bd5a8abd9ddca6a797c175",
+          "status": "identical",
+          "branch_blob": "6898e43d0ea47a0a07bd5a8abd9ddca6a797c175"
+        },
+        {
+          "source_path": "launch_ec2.py",
+          "mode": "100644",
+          "source_blob": "bdc667dd99e3a8b2430bb4bc081b36dec0da24e4",
+          "status": "identical",
+          "branch_blob": "bdc667dd99e3a8b2430bb4bc081b36dec0da24e4"
+        }
+      ]
+    },
+    "bahga_box_2.2_class7": {
+      "commit": "a4114d801381d0987db9a70b6db73ea27a70c31b",
+      "tree": "b1105b5309d4f4a48cedf69527f994ac38618911",
+      "destination": "coursework/2025/bahga-box/2.2",
+      "files": [
+        {
+          "source_path": "README.md",
+          "mode": "100644",
+          "source_blob": "8f73579dea8d0a0e547bbc4ca6968cc8a016b319",
+          "status": "identical",
+          "branch_blob": "8f73579dea8d0a0e547bbc4ca6968cc8a016b319"
+        },
+        {
+          "source_path": "describe_ec2.png",
+          "mode": "100644",
+          "source_blob": "d75fd8fee3a0b478b78e4c5c45095594cd76397d",
+          "status": "identical",
+          "branch_blob": "d75fd8fee3a0b478b78e4c5c45095594cd76397d"
+        },
+        {
+          "source_path": "describe_ec2.py",
+          "mode": "100644",
+          "source_blob": "d4d7d6caa3ebfafb54f8dfb12c7774a31224fd94",
+          "status": "identical",
+          "branch_blob": "d4d7d6caa3ebfafb54f8dfb12c7774a31224fd94"
+        }
+      ]
+    }
+  }
+}
