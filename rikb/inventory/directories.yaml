@@ -1,0 +1,10 @@
+---
+tracked_regular_files: 583
+sampled_file_count: 6
+directories:
+  - id: DIR-001
+    repo_relative_path: assets
+    tracked_entries: 8
+  - id: DIR-002
+    repo_relative_path: docs
+    tracked_entries: 1

@@ -1,0 +1,44 @@
+---
+components:
+  - id: COMP-001
+    type: documentation
+    name: Project README
+    repo_relative_path: README.md
+    evidence:
+      - EVID-002
+    file_id: FILE-001
+  - id: COMP-002
+    type: infrastructure
+    name: Terraform output declarations
+    repo_relative_path: 123025/advanced/outputs.tf
+    evidence:
+      - EVID-003
+    file_id: FILE-002
+  - id: COMP-003
+    type: infrastructure
+    name: Terraform input declarations
+    repo_relative_path: 123025/advanced/variables.tf
+    evidence:
+      - EVID-004
+    file_id: FILE-003
+  - id: COMP-004
+    type: source
+    name: Python application module
+    repo_relative_path: 110725/src/api/app.py
+    evidence:
+      - EVID-005
+    file_id: FILE-004
+  - id: COMP-005
+    type: subproject_docs
+    name: Subproject README
+    repo_relative_path: 091325/README.md
+    evidence:
+      - EVID-006
+    file_id: FILE-005
+  - id: COMP-006
+    type: subproject_docs
+    name: Subproject README
+    repo_relative_path: 092325/README.md
+    evidence:
+      - EVID-007
+    file_id: FILE-006

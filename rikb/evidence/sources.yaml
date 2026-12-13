@@ -1,0 +1,49 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: 95c5ea9179f852ceb0d37ce9d290737f49b4b102
+    related_evidence:
+      - EVID-001
+  - id: SRC-002
+    type: documentation
+    version_or_commit: 95c5ea9179f852ceb0d37ce9d290737f49b4b102
+    related_evidence:
+      - EVID-002
+    repo_relative_path: README.md
+    git_blob: e60f4bd17290472009af56070461bbbb32c48d3b
+  - id: SRC-003
+    type: infrastructure
+    version_or_commit: 95c5ea9179f852ceb0d37ce9d290737f49b4b102
+    related_evidence:
+      - EVID-003
+    repo_relative_path: 123025/advanced/outputs.tf
+    git_blob: 8e86030683706de621a618cc5485e2a924a2f75f
+  - id: SRC-004
+    type: infrastructure
+    version_or_commit: 95c5ea9179f852ceb0d37ce9d290737f49b4b102
+    related_evidence:
+      - EVID-004
+    repo_relative_path: 123025/advanced/variables.tf
+    git_blob: 87914c12f1d29e159d791430bb270910e0a655b7
+  - id: SRC-005
+    type: source
+    version_or_commit: 95c5ea9179f852ceb0d37ce9d290737f49b4b102
+    related_evidence:
+      - EVID-005
+    repo_relative_path: 110725/src/api/app.py
+    git_blob: db00b6a1ca987daf8e1678b90ccceac59820008d
+  - id: SRC-006
+    type: subproject_docs
+    version_or_commit: 95c5ea9179f852ceb0d37ce9d290737f49b4b102
+    related_evidence:
+      - EVID-006
+    repo_relative_path: 091325/README.md
+    git_blob: 8664f9b8809da32b3e185b252ca78dd4940b198e
+  - id: SRC-007
+    type: subproject_docs
+    version_or_commit: 95c5ea9179f852ceb0d37ce9d290737f49b4b102
+    related_evidence:
+      - EVID-007
+    repo_relative_path: 092325/README.md
+    git_blob: 17e98a3bfabfe5e087a9c513a05dd9ae4dbd6c8e

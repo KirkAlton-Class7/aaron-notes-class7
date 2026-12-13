@@ -1,0 +1,29 @@
+---
+id: REPO-001
+type: repository
+name: aaron_notes_class7
+purpose: The README introduction mentions notes.
+repository_type:
+  - infrastructure as code
+languages_by_file_extension:
+  Terraform: 116
+  Markdown: 52
+  Shell: 16
+  HTML: 7
+  Python: 7
+  SQL: 1
+  JavaScript: 1
+source_commit: 95c5ea9179f852ceb0d37ce9d290737f49b4b102
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+  - EVID-005
+  - EVID-006
+  - EVID-007
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

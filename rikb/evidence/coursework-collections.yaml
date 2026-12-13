@@ -1,0 +1,102 @@
+---
+type: class7-coursework-collections
+scope: Student work on kirk-alton
+manifest: coursework/2025/import-manifest.json
+manifest_sha256: 5bc4fdc25631f9b010fd3ef68f1a8108beb4342918c2f8f2809f644dc2279e87
+source_commit: 95c5ea9179f852ceb0d37ce9d290737f49b4b102
+instructor_notes:
+  owner: aaron-dm-mcdonald/Class7-notes
+  path_convention: MMDDYY at the branch root
+  evidence:
+  - 101425/README.md
+  - 101825/README.md
+collections:
+- source_repository: KirkAlton-Class7/hmwk_09.09.2025_class7
+  source_commit: 78308fc4f687a026a253aee73d03141db791fa04
+  source_tree: 49c00af0a5a6cfeedd231816d751160558f31001
+  repo_relative_path: coursework/2025/homework/2025-09-09
+  source_files: 5
+  identical: 5
+  adapted: 0
+  withheld: 0
+- source_repository: KirkAlton-Class7/hmwk_09.23.2025_class7
+  source_commit: 462ba06d82cbdc0f8eab1452faf3dac85e04f479
+  source_tree: 1b27f214561783ff449976aa2353e987a4a4c2ac
+  repo_relative_path: coursework/2025/homework/2025-09-23
+  source_files: 17
+  identical: 12
+  adapted: 5
+  withheld: 0
+- source_repository: KirkAlton-Class7/hmwk_10.04.2025_class7
+  source_commit: c3cbecb03c2047d1833de804dcfbca1789ade61a
+  source_tree: b923954c05543362864bcb747dc4c1fa6e32d281
+  repo_relative_path: coursework/2025/homework/2025-10-04
+  source_files: 35
+  identical: 22
+  adapted: 13
+  withheld: 0
+- source_repository: KirkAlton-Class7/hmwk_10.21.2025_class7
+  source_commit: fc24669c05c133cf53c1074beb371616b902e166
+  source_tree: 8dbe13126ff850d358d994f6c5320bbd1e88ec67
+  repo_relative_path: coursework/2025/homework/2025-10-21
+  source_files: 30
+  identical: 25
+  adapted: 5
+  withheld: 0
+- source_repository: KirkAlton-Class7/bam_1.1_class7
+  source_commit: a2bba420d02cf0e042d7d029c5125561bf5b1db8
+  source_tree: 0a7f206aff94ca40cbc6b83f687a8662b9fa8b94
+  repo_relative_path: coursework/2025/bam/1.1
+  source_files: 3
+  identical: 3
+  adapted: 0
+  withheld: 0
+- source_repository: KirkAlton-Class7/bam_1.2_class7
+  source_commit: 0510054493e9eb327a7e3e40e2f209ae8703de4e
+  source_tree: f4031df76f55c94766d6860bce407c444827bb6d
+  repo_relative_path: coursework/2025/bam/1.2
+  source_files: 3
+  identical: 3
+  adapted: 0
+  withheld: 0
+- source_repository: KirkAlton-Class7/bam_3.1_class7
+  source_commit: 92f9a19182d7363f4b82a99399465424bf1ff00d
+  source_tree: 926f4170f16f2b9d914e0ccf35e2a9a7ccd36d6e
+  repo_relative_path: coursework/2025/bam/3.1
+  source_files: 3
+  identical: 2
+  adapted: 1
+  withheld: 0
+- source_repository: KirkAlton-Class7/bam_3.2_class7
+  source_commit: ef934f7f18092a3eb1dc65d569871bc80636f01f
+  source_tree: 77a920f81961018a1b1df36e0d8cfc9309a1c105
+  repo_relative_path: coursework/2025/bam/3.2
+  source_files: 14
+  identical: 14
+  adapted: 0
+  withheld: 0
+- source_repository: KirkAlton-Class7/bahga_box_2.1_class7
+  source_commit: 914d212193a3519e53b4fdfe8039eba93065c37b
+  source_tree: 6f0be8cd18a507fb4430fb26adaafe0cb7471753
+  repo_relative_path: coursework/2025/bahga-box/2.1
+  source_files: 4
+  identical: 4
+  adapted: 0
+  withheld: 0
+- source_repository: KirkAlton-Class7/bahga_box_2.2_class7
+  source_commit: a4114d801381d0987db9a70b6db73ea27a70c31b
+  source_tree: b1105b5309d4f4a48cedf69527f994ac38618911
+  repo_relative_path: coursework/2025/bahga-box/2.2
+  source_files: 3
+  identical: 3
+  adapted: 0
+  withheld: 0
+content_boundaries:
+- Only the selected revisions of the ten submissions are included. Local edits and
+  the standalone Git histories stay at their sources.
+- Portfolio and team projects have independent histories and are linked from the coursework
+  index.
+- Image privacy edits and all import differences are enumerated by path in the file
+  manifest.
+- No AWS or Terraform command was executed. These historical exercises describe resources
+  and configuration at the time of the lab.
