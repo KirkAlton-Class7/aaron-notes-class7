@@ -16,3 +16,6 @@ temp/
 
 # Plugin dev / node modules (if applicable)
 node_modules/
+
+# Build Lambda layer dependencies locally.
+**/terraform/lambda/layers/**/site-packages/
